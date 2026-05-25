@@ -1,0 +1,6 @@
+{
+  "name": "IMU Tracking",
+  "description": "Continuous 9-axis IMU data collection with dynamic 50Hz downsampling and multi-user multi-activity storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
